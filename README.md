@@ -15,6 +15,7 @@ Sistema da Livraria Plenitude para cadastrar clientes, organizá-los em público
 
 - Sem `+`, o número é tratado como brasileiro: `(27) 99999-9999` vira `5527999999999`.
 - Celular antigo sem o 9 recebe o 9 automaticamente.
+- O mesmo número não pode ser cadastrado duas vezes: o sistema avisa em nome de quem ele já está e não salva.
 - Número de outro país precisa começar com `+` e o código do país.
 
 ### `{nome}` nas mensagens
@@ -34,6 +35,6 @@ Vira o primeiro nome do cliente com inicial maiúscula. Se o cadastro tiver só 
 
 ## Atualizações
 
-A versão aparece no topo da página (por exemplo, `V1.7`) e sobe 0.1 a cada atualização. Depois de publicar, aperte **Ctrl + F5** no navegador para carregar a versão nova.
+A versão aparece no topo da página (por exemplo, `V1.8`) e sobe 0.1 a cada atualização. Depois de publicar, aperte **Ctrl + F5** no navegador para carregar a versão nova.
 
 Quando uma atualização exigir mudança no banco, ela vem com um arquivo novo em `supabase/`, numerado em sequência. Rode-o no Supabase **antes** de publicar o `index.html`.
